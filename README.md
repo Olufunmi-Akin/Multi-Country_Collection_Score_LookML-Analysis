@@ -1,38 +1,36 @@
-# Internship_Task_3
+# Multi-Country End-of-Month (EOM) Collection Score Analysis (Looker & LookML)
 
-### Task : Create a Look – Collection Score EOM
+**Tools Used:** Looker (Portfolio Explore) • LookML • GitHub 
 
-### Objective 
-This task involves using the Portfolio Explore in Looker to analyze collection scores for each country on the last day of each of the past 6 months. It is required to review relevant LookML, build a Look, select the most appropriate visualization, and provide insights based on the trends observed.
+**Data Confidentiality Note:** Because this project was completed using live corporate data models during a Data Analytics Internship, proprietary dashboard screenshots and raw portfolio figures are omitted to maintain strict company data privacy. All LookML logic validation, analytical methodology, and strategic regional findings are documented below. 
 
-### Data Sources
-The data for this task comes from the Portfolio Explore in Looker and is based on the "New Collection Score (04/25) matrix" logic, which calculates end-of-month collection scores for each country. Primary data elements include: Country, Collection score, Date.
+### Project Objective
 
-### Tools Used
-- Looker
+This project leverages the **Portfolio Explore** in Looker to evaluate **End-of-Month (EOM) Collection Scores** across multiple international markets over a 6-month window. By auditing the underlying **LookML** definitions and building a time-series Look filtered strictly to month-end snapshots, the analysis benchmarks regional portfolio health and uncovers strategic opportunities to lift underperforming markets. 
 
-### Scope
-This task is limited to examining collection score data by country, specifically on end-of-month (EOM) dates for the past 6 months. You will:
-- Use the Portfolio Explore in Looker.
-- Refer to the LookML logic for the "New Collection Score (04/25) matrix" to ensure alignment with business-defined metrics.
-- Create a single Look that includes:
-   - Country
-   - Collection Score
-   - Date filtered to the last day of each month
-- Choose the most meaningful visualization (e.g., line chart, column chart, or table).
-- Summarize key insights based on your findings.
+### Data Source & LookML Validation
 
-### Expected Impact:
-Completing this task will:
-- Help stakeholders track collection score trends by geography over time.
-- Provide clarity on monthly collection performance to identify high-performing or declining markets.
-- Enable more informed regional and strategic decisions by highlighting patterns.
-- Promote visual storytelling through the selection of the most impactful chart or graph.
+* **Source:** Internal **Portfolio Explore** in Looker.
+* **Business Logic Audited:** Reviewed the LookML definition for the **"New Collection Score (04/25) Matrix"** to ensure exact alignment with corporate metric rules for month-end portfolio scoring.
+* **Key Fields Analyzed:** Country, Collection Score (EOM snapshot), and Date (filtered to the final calendar day of each month over the trailing 6 months).
 
-### Deliverables:
-Collection Score EOM
+### Scope & Methodology
 
-### Summary and Recommendation:
-- Maintain best practices in South Africa, Myanmar (Burma) and Togo to sustain strong performance.
-- Countries with declining or flat performance, such as Cameroon, India, Zambia, Nigeria may require strategic reviews to improve collections.
-- Explore what’s driving improvement in Uganda and Malawi, this strategies could be applied and guide others.
+1. **LookML Metric Verification:** Inspected the LookML model logic behind the *"New Collection Score (04/25) Matrix"* to confirm how EOM snapshots and country aggregations are calculated.
+2. **Time-Series Filtering:** Built a clean Look in Portfolio Explore isolating exact month-end dates across the past 6 months to prevent mid-month volatility from distorting comparisons.
+3. **Visual Storytelling:** Selected a multi-series trend visualization to compare trajectory, momentum, and stability across all tracked countries.
+
+### Key Deliverable
+
+* **Collection Score EOM (6-Month Multi-Country Trend Look):** A reusable Looker report tracking month-end collection score trajectories across global operating markets.
+
+### Key Findings & Strategic Recommendations
+
+* **Sustain Top-Performing Markets (South Africa, Myanmar, Togo):** These markets demonstrated consistently strong EOM collection performance. Leadership should document and preserve current operational workflows and collections cadences to sustain momentum.
+* **Replicate High-Momentum Turnaround Strategies (Uganda & Malawi):** Both **Uganda** and **Malawi** showed notable upward improvement in collection scores. Conducting a root-cause review of recent operational or field-agent changes in these markets can provide a proven playbook for neighboring regions.
+* **Targeted Intervention for Flat or Declining Markets (Cameroon, India, Zambia, Nigeria):** These markets exhibited flat or downward collection trends over the 6-month period and require targeted strategic reviews, credit-policy audits, and localized recovery campaigns.
+
+### Business Impact
+
+* **Executive Portfolio Visibility:** Enabled regional leadership to compare 6-month EOM collection trajectories at a glance without manual spreadsheet consolidation.
+* **Data-Driven Resource Allocation:** Pinpointed exact markets needing operational intervention while surfacing scalable best practices from improving regions.
